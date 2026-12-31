@@ -1,0 +1,11 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #070a1f; }
+  canvas { display: block; width: 100%; height: 100%; }
+  #caja { position: fixed; left: 50%; bottom: 2%; transform: translateX(-50%);
+    width: min(1100px, 96vw); box-sizing: border-box; padding: 12px 16px; border-radius: 16px;
+    background: rgba(5,7,26,0.55); color: #fff6ef; text-align: center;
+    font: clamp(0.95rem, 2.5vmin, 1.2rem)/1.35 Georgia, serif;
+    text-shadow: 0 1px 3px #000; }
+  #caja[hidden], #texto:empty { display: none; }
+  #texto { margin: 0 0 12px; white-space: pre-line; }
+  #boton { font: inherit; padding: 10px 24px; border: 0; border-radius: 999px;
+    background: #ffcf68; color: #070a1f; cursor: pointer; text-shadow: none; }
